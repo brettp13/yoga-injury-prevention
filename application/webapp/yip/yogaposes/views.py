@@ -1,5 +1,4 @@
 from rest_framework import status, permissions
-from rest_framework.authentication import TokenAuthentication
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -11,8 +10,7 @@ class ListSelectPoses(APIView):
     """
     List poses, or select a single one.
     """
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def get(self, request):
         """

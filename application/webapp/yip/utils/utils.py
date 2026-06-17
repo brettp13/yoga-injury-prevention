@@ -8,7 +8,6 @@ import json
 
 from conditions.models import Condition
 from conditions.serializers import ConditionSerializer
-from user_profiles.models import SearchEntry, UserProfile
 from yogaposes.models import BeneficialPoses, YogaPose
 from yogaposes.serializers import YogaPoseSerializer
 
@@ -25,53 +24,6 @@ def create_email_wrapper(func):
             print("Faking it. create_email function not actually called.\n", flush=True)
 
     return function_wrapper
-
-
-def add_to_mail_list_wrapper(func):
-    """
-    The add_to_mail_list function should only run in prod.
-    """
-    def function_wrapper(email, fname, lname, list_name):
-        if os.environ.get('ENV', None):
-            func(email, fname, lname, list_name)
-        else:
-            print("\nApplication is running in local environment.", flush=True)
-            print("\nFaking it. add_to_mail_list function not actually called.\n", flush=True)
-
-    return function_wrapper
-
-
-def increment_searches(user, yogapose=None, conditions=None, search_type=None):
-    """
-    Increment the number of queries for the given user by 1,
-    and create a search entry object.
-    """
-    user_profile = UserProfile.objects.get(user=user)
-    user_profile.number_of_queries += 1
-    user_profile.save()
-
-    if yogapose:
-        search_criteria = yogapose.sanskrit_name
-        search_type = 'by pose'
-    elif conditions:
-        search_criteria = ''
-        for condition_id in conditions:
-            condition = Condition.objects.get(id=condition_id)
-            search_criteria += '%s ' % condition.name
-    else:
-        print('No pose or condition passed in!', flush=True)
-
-    search_entry = SearchEntry.objects.create(
-            profile=user_profile, search_criteria=search_criteria, search_type=search_type)
-
-
-def increment_logins(user):
-    """
-    Increment the number_of_logins by 1
-    """
-    user_profile = UserProfile.objects.get(user=user)
-    user_profile.number_of_logins += 1
-    user_profile.save()
 
 
 def get_conditions_searched(condition_ids):

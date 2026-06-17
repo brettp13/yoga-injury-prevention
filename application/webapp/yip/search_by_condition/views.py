@@ -1,7 +1,6 @@
 import json
 
 from rest_framework import status, permissions
-from rest_framework.authentication import TokenAuthentication
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -12,15 +11,13 @@ from utils.utils import (
     get_indicated_poses, 
     get_beneficial_poses,
     get_safe_poses, 
-    increment_searches, 
     get_conditions_searched)
 from yogaposes.models import BeneficialPoses
 from yogaposes.serializers import YogaPoseSerializer
 
 
 class SearchForContraindicatedPoses(APIView):
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def post(self, request):
         try:
@@ -35,9 +32,6 @@ class SearchForContraindicatedPoses(APIView):
                     'conditions_searched': condition_serializer.data,
                     'contraindicated_poses': pose_serializer.data}
 
-            increment_searches(
-                user=request.user, conditions=conditions_searched, search_type='contraindicated')
-
             return Response(data, status=status.HTTP_200_OK)
         except Exception as e:
             print(e, flush=True)
@@ -46,8 +40,7 @@ class SearchForContraindicatedPoses(APIView):
 
 
 class SearchForIndicatedPoses(APIView):
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def post(self, request):
         try:
@@ -58,9 +51,6 @@ class SearchForIndicatedPoses(APIView):
                     'yogaposes_and_beneficial_conditions': yoga_poses_and_conditions,
                     'conditions_searched': searched_conditions}
 
-            increment_searches(
-                user=request.user, conditions=conditions_searched, search_type='indicated')
-
             return Response(data, status=status.HTTP_200_OK)
         except Exception as e:
             print(e, flush=True)
@@ -69,8 +59,7 @@ class SearchForIndicatedPoses(APIView):
 
 
 class SearchForBeneficialPoses(APIView):
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def post(self, request):
         try:
@@ -80,10 +69,6 @@ class SearchForBeneficialPoses(APIView):
             data = {'search_type': 'beneficial_poses',
                     'beneficial_poses': beneficial_poses,
                     'conditions_searched': conditions_searched}
-
-            increment_searches(
-                user=request.user, conditions=condition_ids, search_type='beneficial'
-            )
 
             return Response(data, status=status.HTTP_200_OK)
         except Exception as e:
@@ -96,8 +81,7 @@ class WhyYogaHelps(APIView):
     Returns yogaposes.models.BeneficialPoses.why_these_poses_help for the condition
     passed.
     """
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def post(self, request):
         try:
@@ -112,8 +96,7 @@ class WhyYogaHelps(APIView):
             return Response(content, status=status.HTTP_400_BAD_REQUEST)
 
 class SearchForSafePoses(APIView):
-    authentication_classes = (TokenAuthentication,)
-    permission_classes = (permissions.IsAuthenticated,)
+    permission_classes = (permissions.AllowAny,)
 
     def post(self, request):
         yoga_poses = []
@@ -133,12 +116,6 @@ class SearchForSafePoses(APIView):
             data = {'search_type': 'safe poses',
                     'conditions_searched': conditions,
                     'safe_poses': yoga_poses}
-
-            increment_searches(
-                user=request.user,
-                conditions=conditions_searched,
-                search_type='safe'
-            )
 
             return Response(data, status=status.HTTP_200_OK)
         except Exception as e:

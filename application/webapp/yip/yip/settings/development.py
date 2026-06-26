@@ -16,6 +16,13 @@ ALLOWED_HOSTS = ['*']
 STATICFILES_STORAGE = 'django.contrib.staticfiles.storage.StaticFilesStorage'
 STATIC_URL = '/static/'
 
+# Pose/condition images: store on disk when AWS is not configured (single-server deploy).
+# upload_to paths begin with static/... and uWSGI serves /static from BASE_DIR/static.
+if not os.environ.get('AWS_STORAGE_BUCKET_NAME'):
+    DEFAULT_FILE_STORAGE = 'django.core.files.storage.FileSystemStorage'
+    MEDIA_ROOT = os.path.join(BASE_DIR)
+    MEDIA_URL = '/'
+
 # Database
 # https://docs.djangoproject.com/en/3.0/ref/settings/#databases
 

@@ -8,18 +8,31 @@
 .poseDisplay {
     margin-top: 200px;
 }
+.pose-media-col {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+.pose-media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 480px;
+}
 .pose {
     text-align: left;
-    margin-left: 150px;
+    padding: 0 1.5rem;
 }
-@media (max-width: 992px) {
+@media (min-width: 992px) {
     .pose {
-        margin-left: 20px;
-        margin-right: 20px;
+        padding: 0 2rem 0 1rem;
     }
 }
 .poseImg {
-    margin-right: 100px;
+    width: 100%;
+    height: auto;
+    display: block;
 }
 .conditionsHeader {
     font-weight: bold;

@@ -34,6 +34,7 @@ import { BlogService } from './blog/blog.service';
 import { FaqService } from './shared/faq.service';
 import { BlogViewComponent } from './blog/blog-view/blog-view.component';
 import { SafeHtmlPipe } from './shared/format-html.pipe';
+import { PoseImageUrlPipe } from './shared/pose-image-url.pipe';
 import { HttpService } from './shared/http.service';
 import { ViewPoseComponent } from './dashboard/view-pose/view-pose.component';
 import { SearchbarComponent } from './dashboard/search-by-pose/searchbar/searchbar.component';
@@ -74,6 +75,7 @@ import { MedicalGlossaryComponent } from './medical-glossary/medical-glossary.co
     SearchComponent,
     BlogViewComponent,
     SafeHtmlPipe,
+    PoseImageUrlPipe,
     ViewPoseComponent,
     SearchbarComponent,
     FilterPipe,

@@ -56,8 +56,13 @@
 .input-row {
     top: -20px;
 }
-.help-icon {
+.help-glyph {
     color: #0000FF;
+    margin-right: 4px;
+    font-weight: bold;
+}
+.btn-glyph {
+    margin-right: 6px;
 }
 .btn {
     border-radius: 25px;

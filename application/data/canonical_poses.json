@@ -1,0 +1,390 @@
+[
+  {
+    "sanskrit_name": "Adho Mukha Svanasana",
+    "english_name": "Downward facing dog pose"
+  },
+  {
+    "sanskrit_name": "Adho Mukha Vrksasana",
+    "english_name": "Handstand"
+  },
+  {
+    "sanskrit_name": "Anantasana",
+    "english_name": "Side reclining leg lift pose"
+  },
+  {
+    "sanskrit_name": "Ardha Baddha Padma Paschimottanasana",
+    "english_name": "Half bound lotus forward bend pose"
+  },
+  {
+    "sanskrit_name": "Ardha Chandrasana",
+    "english_name": "Half moon pose"
+  },
+  {
+    "sanskrit_name": "Ardha Chandrasana, Parivrtta",
+    "english_name": "Revolved half moon pose"
+  },
+  {
+    "sanskrit_name": "Ardha Matsyendrasana I",
+    "english_name": "Seated twist I pose"
+  },
+  {
+    "sanskrit_name": "Ardha Navasana",
+    "english_name": "Half Boat"
+  },
+  {
+    "sanskrit_name": "Baddha Konasana",
+    "english_name": "Bound angle pose"
+  },
+  {
+    "sanskrit_name": "Balasana",
+    "english_name": "Child pose"
+  },
+  {
+    "sanskrit_name": "Bharadvajasana I",
+    "english_name": "Seated twist"
+  },
+  {
+    "sanskrit_name": "Bharadvajasana II",
+    "english_name": "Seated Twist"
+  },
+  {
+    "sanskrit_name": "Bhujangasana",
+    "english_name": "Cobra pose"
+  },
+  {
+    "sanskrit_name": "Bhujangasana II",
+    "english_name": "Cobra II"
+  },
+  {
+    "sanskrit_name": "Chaturanga Dandasana",
+    "english_name": "The four-limb staff pose"
+  },
+  {
+    "sanskrit_name": "Chatushpadasana (with belt)",
+    "english_name": "Bridge-like Pose"
+  },
+  {
+    "sanskrit_name": "Dandasana",
+    "english_name": "Seated staff pose"
+  },
+  {
+    "sanskrit_name": "Dhanurasana",
+    "english_name": "Bow Pose"
+  },
+  {
+    "sanskrit_name": "Dwi Pada Viparita Dandasana",
+    "english_name": "Bilateral Inverted Staff Pose"
+  },
+  {
+    "sanskrit_name": "Eka Pada Rajakapotasana",
+    "english_name": "One leg king pigeon pose"
+  },
+  {
+    "sanskrit_name": "Eka Pada Sarvangasana (with chair)",
+    "english_name": "One Legged Shoulderstand (with chair)"
+  },
+  {
+    "sanskrit_name": "Eka Pada Viparita Dandasana",
+    "english_name": "One Legged Inverted Staff Pose"
+  },
+  {
+    "sanskrit_name": "Garudasana",
+    "english_name": "Eagle pose"
+  },
+  {
+    "sanskrit_name": "Gomukhasana",
+    "english_name": "Cow's face pose"
+  },
+  {
+    "sanskrit_name": "Halasana",
+    "english_name": "Plow pose"
+  },
+  {
+    "sanskrit_name": "Hanumanasana",
+    "english_name": "Forward splits pose"
+  },
+  {
+    "sanskrit_name": "Janusirsasana",
+    "english_name": "Head to knee pose"
+  },
+  {
+    "sanskrit_name": "Jathara Parivartanasana",
+    "english_name": "Abdominal twist pose"
+  },
+  {
+    "sanskrit_name": "Karnapidasana",
+    "english_name": "Ear Pressure Pose"
+  },
+  {
+    "sanskrit_name": "Krounchasana",
+    "english_name": "Heron pose"
+  },
+  {
+    "sanskrit_name": "Kukkutasana",
+    "english_name": "Rooster Pose"
+  },
+  {
+    "sanskrit_name": "Kurmasana",
+    "english_name": "Tortoise pose"
+  },
+  {
+    "sanskrit_name": "Makarasana",
+    "english_name": "Crocodile Pose"
+  },
+  {
+    "sanskrit_name": "Malasana (Prep I)",
+    "english_name": "Yoga Squat"
+  },
+  {
+    "sanskrit_name": "Malasana (Prep II)",
+    "english_name": "Garland Pose"
+  },
+  {
+    "sanskrit_name": "Marichyasana I",
+    "english_name": "Straight-legged Twisting pose"
+  },
+  {
+    "sanskrit_name": "Marichyasana III",
+    "english_name": "Marichi's pose III"
+  },
+  {
+    "sanskrit_name": "Matsyasana",
+    "english_name": "Fish Pose"
+  },
+  {
+    "sanskrit_name": "Mayurasana (with props)",
+    "english_name": "Peacock pose"
+  },
+  {
+    "sanskrit_name": "Natarajasana",
+    "english_name": "Dancer king pose"
+  },
+  {
+    "sanskrit_name": "Padahastasana",
+    "english_name": "Standing on hands forward bend pose"
+  },
+  {
+    "sanskrit_name": "Padangusthasana",
+    "english_name": "Hand to Big Toe Pose"
+  },
+  {
+    "sanskrit_name": "Padmasana",
+    "english_name": "Lotus pose"
+  },
+  {
+    "sanskrit_name": "Parighasana",
+    "english_name": "Gate Latch Pose"
+  },
+  {
+    "sanskrit_name": "Paripurna Navasana",
+    "english_name": "Full boat pose"
+  },
+  {
+    "sanskrit_name": "Parivrtta Janusirsasana",
+    "english_name": "Revolved head to knee pose - an abdominal twist"
+  },
+  {
+    "sanskrit_name": "Parivrtta Parsvakonasana",
+    "english_name": "Revolved side angle stretch pose"
+  },
+  {
+    "sanskrit_name": "Parivrtta Trikonasana",
+    "english_name": "Revolved triangle pose"
+  },
+  {
+    "sanskrit_name": "Parsva Halasana",
+    "english_name": "Side Plow"
+  },
+  {
+    "sanskrit_name": "Parsva Sarvangasana",
+    "english_name": "Parsva Sarvangasana"
+  },
+  {
+    "sanskrit_name": "Parsvaika Pada Sarvangasana",
+    "english_name": "Sideways Leg Shoulderstand"
+  },
+  {
+    "sanskrit_name": "Parsvottanasana",
+    "english_name": "Intense side stretch pose"
+  },
+  {
+    "sanskrit_name": "Parvatasana in Svastikasana",
+    "english_name": "Parvatasana in simple crossed legs"
+  },
+  {
+    "sanskrit_name": "Paschimottanasana",
+    "english_name": "Seated forward bend pose"
+  },
+  {
+    "sanskrit_name": "Prasarita Padottanasana I",
+    "english_name": "Spread legs intense stretch pose"
+  },
+  {
+    "sanskrit_name": "Salabhasana",
+    "english_name": "Locust pose"
+  },
+  {
+    "sanskrit_name": "Salamba Sarvangasana I",
+    "english_name": "Shoulderstand pose"
+  },
+  {
+    "sanskrit_name": "Salamba Setu Bandhasana",
+    "english_name": "Supported bridge pose"
+  },
+  {
+    "sanskrit_name": "Salamba Sirsasana",
+    "english_name": "Headstand pose"
+  },
+  {
+    "sanskrit_name": "Savasana",
+    "english_name": "Corpse pose"
+  },
+  {
+    "sanskrit_name": "Seated Eka Pada Sirsasana Variation",
+    "english_name": "Seated leg behind head pose variation"
+  },
+  {
+    "sanskrit_name": "Setubandha Sarvangasana I",
+    "english_name": "Bridge Shoulder Stand"
+  },
+  {
+    "sanskrit_name": "Setubandha Sarvangasana II",
+    "english_name": "Bridge Shoulder Stand II"
+  },
+  {
+    "sanskrit_name": "Siddhasana",
+    "english_name": "Inspired Sage Pose"
+  },
+  {
+    "sanskrit_name": "Sukhasana",
+    "english_name": "Mindfulness Pose"
+  },
+  {
+    "sanskrit_name": "Supta Baddha Konasana (with bolsters)",
+    "english_name": "Supine Bound Angle Pose"
+  },
+  {
+    "sanskrit_name": "Supta Konasana",
+    "english_name": "Supine Angle Pose"
+  },
+  {
+    "sanskrit_name": "Supta Padangusthasana I with props",
+    "english_name": "Supine hand to big toe I pose"
+  },
+  {
+    "sanskrit_name": "Supta Padangusthasana II",
+    "english_name": "Supine hand to big toe II pose"
+  },
+  {
+    "sanskrit_name": "Supta Virasana",
+    "english_name": "Supine hero pose"
+  },
+  {
+    "sanskrit_name": "Surya Namaskar(only one part shown)",
+    "english_name": "Sun Salute"
+  },
+  {
+    "sanskrit_name": "Tadasana",
+    "english_name": "Mountain pose"
+  },
+  {
+    "sanskrit_name": "Tolasana with props",
+    "english_name": "Balance scale pose"
+  },
+  {
+    "sanskrit_name": "Trianga Mukhaikapada Paschimottanasana",
+    "english_name": "Three limbs one leg forward bend pose"
+  },
+  {
+    "sanskrit_name": "Ubhaya Padangusthasana",
+    "english_name": "Hand to Toe Pose"
+  },
+  {
+    "sanskrit_name": "Upavista Konasana",
+    "english_name": "Seated angle pose"
+  },
+  {
+    "sanskrit_name": "Upavista Konasana using prop",
+    "english_name": "Seated angle pose with prop"
+  },
+  {
+    "sanskrit_name": "Urdhva Dhanurasana I",
+    "english_name": "Upward bow pose"
+  },
+  {
+    "sanskrit_name": "Urdhva Kukkutasana",
+    "english_name": "Upwards rooster pose"
+  },
+  {
+    "sanskrit_name": "Urdhva Mukha Paschimottanasana I",
+    "english_name": "Seated forward bend - balancing variation pose"
+  },
+  {
+    "sanskrit_name": "Urdhva Mukha Paschimottanasana II",
+    "english_name": "Upwards face east west pose"
+  },
+  {
+    "sanskrit_name": "Urdhva Mukha Svanasana",
+    "english_name": "Upward facing dog pose"
+  },
+  {
+    "sanskrit_name": "Urdhva Prasarita Padasana",
+    "english_name": "Raised legs extention pose"
+  },
+  {
+    "sanskrit_name": "Ustrasana",
+    "english_name": "Camel pose"
+  },
+  {
+    "sanskrit_name": "Utkatasana",
+    "english_name": "Chair pose"
+  },
+  {
+    "sanskrit_name": "Uttana Padasana",
+    "english_name": "Raised Leg Pose"
+  },
+  {
+    "sanskrit_name": "Uttanasana",
+    "english_name": "Extreme forward bend"
+  },
+  {
+    "sanskrit_name": "Utthita Hasta Padangusthasana",
+    "english_name": "Standing hand to toe pose"
+  },
+  {
+    "sanskrit_name": "Utthita Parsvakonasana",
+    "english_name": "Side angle stretch pose"
+  },
+  {
+    "sanskrit_name": "Utthita Trikonasana",
+    "english_name": "Extended triangle pose"
+  },
+  {
+    "sanskrit_name": "Vasisthasana",
+    "english_name": "Side plank pose"
+  },
+  {
+    "sanskrit_name": "Viparita Karani",
+    "english_name": "Legs up the wall pose"
+  },
+  {
+    "sanskrit_name": "Virabhadrasana I",
+    "english_name": "Proud warrior I pose"
+  },
+  {
+    "sanskrit_name": "Virabhadrasana II",
+    "english_name": "Proud warrior II pose"
+  },
+  {
+    "sanskrit_name": "Virabhadrasana III",
+    "english_name": "Proud warrior III pose"
+  },
+  {
+    "sanskrit_name": "Virasana",
+    "english_name": "Hero pose"
+  },
+  {
+    "sanskrit_name": "Vrksasana",
+    "english_name": "Tree pose"
+  }
+]

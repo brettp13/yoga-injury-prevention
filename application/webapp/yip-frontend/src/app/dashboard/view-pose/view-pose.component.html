@@ -1,16 +1,20 @@
 
-    <div class="poseDisplay container p-0">
-        <div class="row no-gutters">
-            <div class="col-lg-6 col-sm-12" align="left">
-                    <img class="img-fluid poseImg" src="{{ selectedPose.image }}" alt="{{ selectedPose.sanskrit_name }} {{ selectedPose.english_name }}">
-                    <div *ngIf="selectedPose.info != ''" 
-                         class="row no-gutters justify-content-center">
-                        <button class="btn displayPoseInfoCallToAction"
-                                data-toggle="modal"
-                                data-target="#poseInfoModal">Learn more + how-to</button>
-                    </div>
+    <div class="poseDisplay container">
+        <div class="row">
+            <div class="col-lg-6 col-12 pose-media-col" *ngIf="(selectedPose.image | poseImageUrl) || selectedPose.info">
+                <div class="pose-media">
+                    <img *ngIf="selectedPose.image | poseImageUrl as imageUrl"
+                         class="img-fluid poseImg"
+                         [src]="imageUrl"
+                         (error)="$event.target.remove()"
+                         alt="{{ selectedPose.sanskrit_name }} {{ selectedPose.english_name }}">
+                    <button *ngIf="selectedPose.info != ''"
+                            class="btn displayPoseInfoCallToAction"
+                            data-toggle="modal"
+                            data-target="#poseInfoModal">Learn more + how-to</button>
+                </div>
             </div>
-            <div class="col-lg-6 col-sm-10">
+            <div class="col-lg-6 col-12">
                 <div class="pose">
                 <a (click)="returnToConditions()"
                    style="text-decoration: underline;"> Back</a>

@@ -61,7 +61,7 @@
                 <div class="col-xs-12 col-md-6"
                      *ngFor="let pose of contraindicatedPoses.contraindicated_poses">
                      <div class="card">
-                        <img src="{{ pose.image }}" class="card-img-top" alt="{{ pose.sanskrit_name }} {{ pose.english_name }}">
+                        <img *ngIf="pose.image | poseImageUrl as imageUrl" [src]="imageUrl" (error)="$event.target.remove()" class="card-img-top" alt="{{ pose.sanskrit_name }} {{ pose.english_name }}">
                         <div class="card-body">
                           <p class="card-text sanskrit-name">{{ pose.sanskrit_name }}</p>
                           <p class="card-text english-name">{{ pose.english_name }}</p>
@@ -89,7 +89,7 @@
                 <div class="col-xs-12 col-md-6"
                      *ngFor="let pose of beneficialPoses.beneficial_poses">
                      <div class="card">
-                        <img src="{{ pose.image }}" class="card-img-top" alt="...">
+                        <img *ngIf="pose.image | poseImageUrl as imageUrl" [src]="imageUrl" (error)="$event.target.remove()" class="card-img-top" alt="{{ pose.sanskrit_name }} {{ pose.english_name }}">
                         <div class="card-body">
                           <p class="card-text sanskrit-name">{{ pose.sanskrit_name }}</p>
                           <p class="card-text english-name">{{ pose.english_name }}</p>
@@ -116,7 +116,7 @@
                 <div class="col-xs-12 col-md-6"
                      *ngFor="let pose of safePoses.safe_poses">
                      <div class="card">
-                        <img src="{{ pose.image }}" class="card-img-top" alt="...">
+                        <img *ngIf="pose.image | poseImageUrl as imageUrl" [src]="imageUrl" (error)="$event.target.remove()" class="card-img-top" alt="{{ pose.sanskrit_name }} {{ pose.english_name }}">
                         <div class="card-body">
                           <p class="card-text sanskrit-name">{{ pose.sanskrit_name }}</p>
                           <p class="card-text english-name">{{ pose.english_name }}</p>

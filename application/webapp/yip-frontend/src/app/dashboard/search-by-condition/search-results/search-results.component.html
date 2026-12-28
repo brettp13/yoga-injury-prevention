@@ -22,7 +22,7 @@
              class="col-4">
             <div (click)="viewPose(result.id)"
                  class="card result">
-                <img class="card-img-top img-fluid" src="{{result.image}}" alt="{{result.english_name}} {{result.sanskrit_name}}">
+                <img *ngIf="result.image | poseImageUrl as imageUrl" class="card-img-top img-fluid" [src]="imageUrl" (error)="$event.target.remove()" alt="{{result.english_name}} {{result.sanskrit_name}}">
                 <div class="card-body">
                     <h5 class="card-title">{{result.sanskrit_name}}</h5>
                     <h5 class="card-title">{{result.english_name}}</h5>
@@ -38,7 +38,7 @@
              class="col-4">
             <div (click)="viewPose(result.id)"
                  class="card result">
-                <img class="card-img-top img-fluid" src="{{result.image}}" alt="{{result.english_name}} {{result.sanskrit_name}}">
+                <img *ngIf="result.image | poseImageUrl as imageUrl" class="card-img-top img-fluid" [src]="imageUrl" (error)="$event.target.remove()" alt="{{result.english_name}} {{result.sanskrit_name}}">
                 <div class="card-body">
                     <h5 class="card-title">{{result.sanskrit_name}}</h5>
                     <h5 class="card-title">{{result.english_name}}</h5>
@@ -54,7 +54,7 @@
              class="col-4">
             <div (click)="viewPose(result.id)"
                  class="card result">
-                <img class="card-img-top img-fluid" src="{{result.image}}" alt="{{result.english_name}} {{result.sanskrit_name}}">
+                <img *ngIf="result.image | poseImageUrl as imageUrl" class="card-img-top img-fluid" [src]="imageUrl" (error)="$event.target.remove()" alt="{{result.english_name}} {{result.sanskrit_name}}">
                 <div class="card-body">
                     <h5 class="card-title">{{result.sanskrit_name}}</h5>
                     <h5 class="card-title">{{result.english_name}}</h5>

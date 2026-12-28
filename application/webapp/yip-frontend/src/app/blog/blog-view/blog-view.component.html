@@ -1,11 +1,19 @@
 <h2 class="blog-title">{{blogPost.title}}</h2>
-<img *ngIf="author.picture" src="{{ author.picture }}" 
+<img *ngIf="blogPost.image | poseImageUrl as imageUrl"
+     [src]="imageUrl"
+     (error)="$event.target.remove()"
+     [alt]="blogPost.title"
+     class="blogFeatureImage">
+<img *ngIf="author.picture | poseImageUrl as authorUrl"
+     [src]="authorUrl"
+     (error)="$event.target.remove()"
      alt="{{ author.first_name }} {{ author.last_name }}"
      class="authorImage">
 <p class="blog-author">{{author.first_name}} {{author.last_name}}</p>
 <hr>
 <div [innerHtml]="blogPost.body | safeHtml"
      class="blog-post"></div>
+
 
 <br />
 <br />

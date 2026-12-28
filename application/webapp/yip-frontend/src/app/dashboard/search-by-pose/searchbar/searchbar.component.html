@@ -33,7 +33,7 @@
         <div *ngIf="!isListView" class="row no-gutters">
             <div *ngFor="let pose of poses | yogaPoseFilter:searchText" class="col-lg-4 col-sm-12">
                 <div (click)="viewPose(pose.id)" class="card">
-                    <img class="card-img-top img-fluid" src="{{ pose.image }}" alt="{{ pose.english_name }} {{ pose.sanskrit_name }}">
+                    <img *ngIf="pose.image | poseImageUrl as imageUrl" class="card-img-top img-fluid" [src]="imageUrl" (error)="$event.target.remove()" alt="{{ pose.english_name }} {{ pose.sanskrit_name }}">
                     <div class="card-body">
                         <h5 class="card-title">{{ pose.sanskrit_name }}</h5>
                         <h5 class="card-title">{{ pose.english_name }}</h5>

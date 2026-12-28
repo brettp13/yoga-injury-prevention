@@ -1,0 +1,687 @@
+{
+  "source": "https://yogatherapedia.org/wp-json/wp/v2/media",
+  "found_count": 97,
+  "missing_count": 0,
+  "poses": [
+    {
+      "sanskrit_name": "Adho Mukha Svanasana",
+      "english_name": "Downward facing dog pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Adho-Mukha-Svanasana.jpg",
+      "local_image": "images/Adho-Mukha-Svanasana.jpg",
+      "matched_stem": "Adho-Mukha-Svanasana"
+    },
+    {
+      "sanskrit_name": "Adho Mukha Vrksasana",
+      "english_name": "Handstand",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Adho_Mukha_Vrksasana.png",
+      "local_image": "images/Adho_Mukha_Vrksasana.png",
+      "matched_stem": "Adho_Mukha_Vrksasana"
+    },
+    {
+      "sanskrit_name": "Anantasana",
+      "english_name": "Side reclining leg lift pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/anantasana.png",
+      "local_image": "images/anantasana.png",
+      "matched_stem": "anantasana"
+    },
+    {
+      "sanskrit_name": "Ardha Baddha Padma Paschimottanasana",
+      "english_name": "Half bound lotus forward bend pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ardhabaddhapadmapaschimottanasana.png",
+      "local_image": "images/ardhabaddhapadmapaschimottanasana.png",
+      "matched_stem": "ardhabaddhapadmapaschimottanasana"
+    },
+    {
+      "sanskrit_name": "Ardha Chandrasana",
+      "english_name": "Half moon pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ardhachandrasana.png",
+      "local_image": "images/ardhachandrasana.png",
+      "matched_stem": "ardhachandrasana"
+    },
+    {
+      "sanskrit_name": "Ardha Chandrasana, Parivrtta",
+      "english_name": "Revolved half moon pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ardhachandrasanaparivrtta.png",
+      "local_image": "images/ardhachandrasanaparivrtta.png",
+      "matched_stem": "ardhachandrasanaparivrtta"
+    },
+    {
+      "sanskrit_name": "Ardha Matsyendrasana I",
+      "english_name": "Seated twist I pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Ardha-Matsyendrasana-I.png",
+      "local_image": "images/Ardha-Matsyendrasana-I.png",
+      "matched_stem": "Ardha-Matsyendrasana-I"
+    },
+    {
+      "sanskrit_name": "Ardha Navasana",
+      "english_name": "Half Boat",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ardhanavasana.png",
+      "local_image": "images/ardhanavasana.png",
+      "matched_stem": "ardhanavasana"
+    },
+    {
+      "sanskrit_name": "Baddha Konasana",
+      "english_name": "Bound angle pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Baddha-Konasana.png",
+      "local_image": "images/Baddha-Konasana.png",
+      "matched_stem": "Baddha-Konasana"
+    },
+    {
+      "sanskrit_name": "Balasana",
+      "english_name": "Child pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/balasana.png",
+      "local_image": "images/balasana.png",
+      "matched_stem": "balasana"
+    },
+    {
+      "sanskrit_name": "Bharadvajasana I",
+      "english_name": "Seated twist",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Bharadvajasana-I.png",
+      "local_image": "images/Bharadvajasana-I.png",
+      "matched_stem": "Bharadvajasana-I"
+    },
+    {
+      "sanskrit_name": "Bharadvajasana II",
+      "english_name": "Seated Twist",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Bharadvajasana-II.png",
+      "local_image": "images/Bharadvajasana-II.png",
+      "matched_stem": "Bharadvajasana-II"
+    },
+    {
+      "sanskrit_name": "Bhujangasana",
+      "english_name": "Cobra pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/bhujangasana.png",
+      "local_image": "images/bhujangasana.png",
+      "matched_stem": "bhujangasana"
+    },
+    {
+      "sanskrit_name": "Bhujangasana II",
+      "english_name": "Cobra II",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Bhujangasana-II.png",
+      "local_image": "images/Bhujangasana-II.png",
+      "matched_stem": "Bhujangasana-II"
+    },
+    {
+      "sanskrit_name": "Chaturanga Dandasana",
+      "english_name": "The four-limb staff pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/chaturangadandasana.png",
+      "local_image": "images/chaturangadandasana.png",
+      "matched_stem": "chaturangadandasana"
+    },
+    {
+      "sanskrit_name": "Chatushpadasana (with belt)",
+      "english_name": "Bridge-like Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/chatushpadasanawith_belt.png",
+      "local_image": "images/chatushpadasanawith_belt.png",
+      "matched_stem": "chatushpadasanawith_belt"
+    },
+    {
+      "sanskrit_name": "Dandasana",
+      "english_name": "Seated staff pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/dandasana.png",
+      "local_image": "images/dandasana.png",
+      "matched_stem": "dandasana"
+    },
+    {
+      "sanskrit_name": "Dhanurasana",
+      "english_name": "Bow Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/dhanurasana.png",
+      "local_image": "images/dhanurasana.png",
+      "matched_stem": "dhanurasana"
+    },
+    {
+      "sanskrit_name": "Dwi Pada Viparita Dandasana",
+      "english_name": "Bilateral Inverted Staff Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/dwipadaviparitadandasana.png",
+      "local_image": "images/dwipadaviparitadandasana.png",
+      "matched_stem": "dwipadaviparitadandasana"
+    },
+    {
+      "sanskrit_name": "Eka Pada Rajakapotasana",
+      "english_name": "One leg king pigeon pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ekapadarajakapotasana.png",
+      "local_image": "images/ekapadarajakapotasana.png",
+      "matched_stem": "ekapadarajakapotasana"
+    },
+    {
+      "sanskrit_name": "Eka Pada Sarvangasana (with chair)",
+      "english_name": "One Legged Shoulderstand (with chair)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ekapadasarvangasanawith_chair.png",
+      "local_image": "images/ekapadasarvangasanawith_chair.png",
+      "matched_stem": "ekapadasarvangasanawith_chair"
+    },
+    {
+      "sanskrit_name": "Eka Pada Viparita Dandasana",
+      "english_name": "One Legged Inverted Staff Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ekapadaviparitadandasana.png",
+      "local_image": "images/ekapadaviparitadandasana.png",
+      "matched_stem": "ekapadaviparitadandasana"
+    },
+    {
+      "sanskrit_name": "Garudasana",
+      "english_name": "Eagle pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/garudasana.png",
+      "local_image": "images/garudasana.png",
+      "matched_stem": "garudasana"
+    },
+    {
+      "sanskrit_name": "Gomukhasana",
+      "english_name": "Cow's face pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/gomukhasana.png",
+      "local_image": "images/gomukhasana.png",
+      "matched_stem": "gomukhasana"
+    },
+    {
+      "sanskrit_name": "Halasana",
+      "english_name": "Plow pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/halasana.png",
+      "local_image": "images/halasana.png",
+      "matched_stem": "halasana"
+    },
+    {
+      "sanskrit_name": "Hanumanasana",
+      "english_name": "Forward splits pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/hanumanasana.png",
+      "local_image": "images/hanumanasana.png",
+      "matched_stem": "hanumanasana"
+    },
+    {
+      "sanskrit_name": "Janusirsasana",
+      "english_name": "Head to knee pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/janusirsasana.png",
+      "local_image": "images/janusirsasana.png",
+      "matched_stem": "janusirsasana"
+    },
+    {
+      "sanskrit_name": "Jathara Parivartanasana",
+      "english_name": "Abdominal twist pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Jathara-Parivartanasana.png",
+      "local_image": "images/Jathara-Parivartanasana.png",
+      "matched_stem": "Jathara-Parivartanasana"
+    },
+    {
+      "sanskrit_name": "Karnapidasana",
+      "english_name": "Ear Pressure Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/karnapidasana.png",
+      "local_image": "images/karnapidasana.png",
+      "matched_stem": "karnapidasana"
+    },
+    {
+      "sanskrit_name": "Krounchasana",
+      "english_name": "Heron pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/krounchasana.png",
+      "local_image": "images/krounchasana.png",
+      "matched_stem": "krounchasana"
+    },
+    {
+      "sanskrit_name": "Kukkutasana",
+      "english_name": "Rooster Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/kukkutasana.png",
+      "local_image": "images/kukkutasana.png",
+      "matched_stem": "kukkutasana"
+    },
+    {
+      "sanskrit_name": "Kurmasana",
+      "english_name": "Tortoise pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/kurmasana.png",
+      "local_image": "images/kurmasana.png",
+      "matched_stem": "kurmasana"
+    },
+    {
+      "sanskrit_name": "Makarasana",
+      "english_name": "Crocodile Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/makarasana.png",
+      "local_image": "images/makarasana.png",
+      "matched_stem": "makarasana"
+    },
+    {
+      "sanskrit_name": "Malasana (Prep I)",
+      "english_name": "Yoga Squat",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Malasana-Prep-I.png",
+      "local_image": "images/Malasana-Prep-I.png",
+      "matched_stem": "Malasana-Prep-I"
+    },
+    {
+      "sanskrit_name": "Malasana (Prep II)",
+      "english_name": "Garland Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Malasana-Prep-II.png",
+      "local_image": "images/Malasana-Prep-II.png",
+      "matched_stem": "Malasana-Prep-II"
+    },
+    {
+      "sanskrit_name": "Marichyasana I",
+      "english_name": "Straight-legged Twisting pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Marichyasana-I.png",
+      "local_image": "images/Marichyasana-I.png",
+      "matched_stem": "Marichyasana-I"
+    },
+    {
+      "sanskrit_name": "Marichyasana III",
+      "english_name": "Marichi's pose III",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Marichyasana-III.png",
+      "local_image": "images/Marichyasana-III.png",
+      "matched_stem": "Marichyasana-III"
+    },
+    {
+      "sanskrit_name": "Matsyasana",
+      "english_name": "Fish Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Matsyasana.png",
+      "local_image": "images/Matsyasana.png",
+      "matched_stem": "Matsyasana"
+    },
+    {
+      "sanskrit_name": "Mayurasana (with props)",
+      "english_name": "Peacock pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/mayurasanawith_props.png",
+      "local_image": "images/mayurasanawith_props.png",
+      "matched_stem": "mayurasanawith_props"
+    },
+    {
+      "sanskrit_name": "Natarajasana",
+      "english_name": "Dancer king pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/natarajasana.png",
+      "local_image": "images/natarajasana.png",
+      "matched_stem": "natarajasana"
+    },
+    {
+      "sanskrit_name": "Padahastasana",
+      "english_name": "Standing on hands forward bend pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/padahastasana.png",
+      "local_image": "images/padahastasana.png",
+      "matched_stem": "padahastasana"
+    },
+    {
+      "sanskrit_name": "Padangusthasana",
+      "english_name": "Hand to Big Toe Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/padangusthasana.png",
+      "local_image": "images/padangusthasana.png",
+      "matched_stem": "padangusthasana"
+    },
+    {
+      "sanskrit_name": "Padmasana",
+      "english_name": "Lotus pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/padmasana.png",
+      "local_image": "images/padmasana.png",
+      "matched_stem": "padmasana"
+    },
+    {
+      "sanskrit_name": "Parighasana",
+      "english_name": "Gate Latch Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parighasana.png",
+      "local_image": "images/parighasana.png",
+      "matched_stem": "parighasana"
+    },
+    {
+      "sanskrit_name": "Paripurna Navasana",
+      "english_name": "Full boat pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/paripurnanavasana.png",
+      "local_image": "images/paripurnanavasana.png",
+      "matched_stem": "paripurnanavasana"
+    },
+    {
+      "sanskrit_name": "Parivrtta Janusirsasana",
+      "english_name": "Revolved head to knee pose - an abdominal twist",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parivrttajanusirsasana.png",
+      "local_image": "images/parivrttajanusirsasana.png",
+      "matched_stem": "parivrttajanusirsasana"
+    },
+    {
+      "sanskrit_name": "Parivrtta Parsvakonasana",
+      "english_name": "Revolved side angle stretch pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parivrttaparsvakonasana.png",
+      "local_image": "images/parivrttaparsvakonasana.png",
+      "matched_stem": "parivrttaparsvakonasana"
+    },
+    {
+      "sanskrit_name": "Parivrtta Trikonasana",
+      "english_name": "Revolved triangle pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parivrttatrikonasana.png",
+      "local_image": "images/parivrttatrikonasana.png",
+      "matched_stem": "parivrttatrikonasana"
+    },
+    {
+      "sanskrit_name": "Parsva Halasana",
+      "english_name": "Side Plow",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parsvahalasana.png",
+      "local_image": "images/parsvahalasana.png",
+      "matched_stem": "parsvahalasana"
+    },
+    {
+      "sanskrit_name": "Parsva Sarvangasana",
+      "english_name": "Parsva Sarvangasana",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parsvasarvangasana.png",
+      "local_image": "images/parsvasarvangasana.png",
+      "matched_stem": "parsvasarvangasana"
+    },
+    {
+      "sanskrit_name": "Parsvaika Pada Sarvangasana",
+      "english_name": "Sideways Leg Shoulderstand",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parsvaikapadasarvangasana.png",
+      "local_image": "images/parsvaikapadasarvangasana.png",
+      "matched_stem": "parsvaikapadasarvangasana"
+    },
+    {
+      "sanskrit_name": "Parsvottanasana",
+      "english_name": "Intense side stretch pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parsvottanasana.png",
+      "local_image": "images/parsvottanasana.png",
+      "matched_stem": "parsvottanasana"
+    },
+    {
+      "sanskrit_name": "Parvatasana in Svastikasana",
+      "english_name": "Parvatasana in simple crossed legs",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/parvatasanainsvastikasana.png",
+      "local_image": "images/parvatasanainsvastikasana.png",
+      "matched_stem": "parvatasanainsvastikasana"
+    },
+    {
+      "sanskrit_name": "Paschimottanasana",
+      "english_name": "Seated forward bend pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/paschimottanasana.png",
+      "local_image": "images/paschimottanasana.png",
+      "matched_stem": "paschimottanasana"
+    },
+    {
+      "sanskrit_name": "Prasarita Padottanasana I",
+      "english_name": "Spread legs intense stretch pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/prasaritapadottanasanaI.png",
+      "local_image": "images/prasaritapadottanasanaI.png",
+      "matched_stem": "prasaritapadottanasanaI"
+    },
+    {
+      "sanskrit_name": "Salabhasana",
+      "english_name": "Locust pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Salabhasana.jpg",
+      "local_image": "images/Salabhasana.jpg",
+      "matched_stem": "Salabhasana"
+    },
+    {
+      "sanskrit_name": "Salamba Sarvangasana I",
+      "english_name": "Shoulderstand pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Salamba-Sarvangasana.png",
+      "local_image": "images/Salamba-Sarvangasana.png",
+      "matched_stem": "Salamba-Sarvangasana"
+    },
+    {
+      "sanskrit_name": "Salamba Setu Bandhasana",
+      "english_name": "Supported bridge pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/salambasetubandhasana.png",
+      "local_image": "images/salambasetubandhasana.png",
+      "matched_stem": "salambasetubandhasana"
+    },
+    {
+      "sanskrit_name": "Salamba Sirsasana",
+      "english_name": "Headstand pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/salambasirsasana.png",
+      "local_image": "images/salambasirsasana.png",
+      "matched_stem": "salambasirsasana"
+    },
+    {
+      "sanskrit_name": "Savasana",
+      "english_name": "Corpse pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/savasana.png",
+      "local_image": "images/savasana.png",
+      "matched_stem": "savasana"
+    },
+    {
+      "sanskrit_name": "Seated Eka Pada Sirsasana Variation",
+      "english_name": "Seated leg behind head pose variation",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/seatedekapadasirsasanavariation.png",
+      "local_image": "images/seatedekapadasirsasanavariation.png",
+      "matched_stem": "seatedekapadasirsasanavariation"
+    },
+    {
+      "sanskrit_name": "Setubandha Sarvangasana I",
+      "english_name": "Bridge Shoulder Stand",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Setubandha-Sarvangasana-I.png",
+      "local_image": "images/Setubandha-Sarvangasana-I.png",
+      "matched_stem": "Setubandha-Sarvangasana-I"
+    },
+    {
+      "sanskrit_name": "Setubandha Sarvangasana II",
+      "english_name": "Bridge Shoulder Stand II",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/setubandhasarvangasanaII.png",
+      "local_image": "images/setubandhasarvangasanaII.png",
+      "matched_stem": "setubandhasarvangasanaII"
+    },
+    {
+      "sanskrit_name": "Siddhasana",
+      "english_name": "Inspired Sage Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/siddhasana.png",
+      "local_image": "images/siddhasana.png",
+      "matched_stem": "siddhasana"
+    },
+    {
+      "sanskrit_name": "Sukhasana",
+      "english_name": "Mindfulness Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Sukhasana.png",
+      "local_image": "images/Sukhasana.png",
+      "matched_stem": "Sukhasana"
+    },
+    {
+      "sanskrit_name": "Supta Baddha Konasana (with bolsters)",
+      "english_name": "Supine Bound Angle Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Supta-Baddha-Konasana-with-bolsters.png",
+      "local_image": "images/Supta-Baddha-Konasana-with-bolsters.png",
+      "matched_stem": "Supta-Baddha-Konasana-with-bolsters"
+    },
+    {
+      "sanskrit_name": "Supta Konasana",
+      "english_name": "Supine Angle Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Supta-Konasana.png",
+      "local_image": "images/Supta-Konasana.png",
+      "matched_stem": "Supta-Konasana"
+    },
+    {
+      "sanskrit_name": "Supta Padangusthasana I with props",
+      "english_name": "Supine hand to big toe I pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/suptapadangusthasanaIwithprops.png",
+      "local_image": "images/suptapadangusthasanaIwithprops.png",
+      "matched_stem": "suptapadangusthasanaIwithprops"
+    },
+    {
+      "sanskrit_name": "Supta Padangusthasana II",
+      "english_name": "Supine hand to big toe II pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Supta-Padangusthasana-II.png",
+      "local_image": "images/Supta-Padangusthasana-II.png",
+      "matched_stem": "Supta-Padangusthasana-II"
+    },
+    {
+      "sanskrit_name": "Supta Virasana",
+      "english_name": "Supine hero pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/suptavirasana.png",
+      "local_image": "images/suptavirasana.png",
+      "matched_stem": "suptavirasana"
+    },
+    {
+      "sanskrit_name": "Surya Namaskar(only one part shown)",
+      "english_name": "Sun Salute",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/suryanamaskaronly_one_part_shown.png",
+      "local_image": "images/suryanamaskaronly_one_part_shown.png",
+      "matched_stem": "suryanamaskaronly_one_part_shown"
+    },
+    {
+      "sanskrit_name": "Tadasana",
+      "english_name": "Mountain pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/tadasana.png",
+      "local_image": "images/tadasana.png",
+      "matched_stem": "tadasana"
+    },
+    {
+      "sanskrit_name": "Tolasana with props",
+      "english_name": "Balance scale pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Tolasana-with-props.png",
+      "local_image": "images/Tolasana-with-props.png",
+      "matched_stem": "Tolasana-with-props"
+    },
+    {
+      "sanskrit_name": "Trianga Mukhaikapada Paschimottanasana",
+      "english_name": "Three limbs one leg forward bend pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Trianga-Mukhaikapada-Paschimottanasana.png",
+      "local_image": "images/Trianga-Mukhaikapada-Paschimottanasana.png",
+      "matched_stem": "Trianga-Mukhaikapada-Paschimottanasana"
+    },
+    {
+      "sanskrit_name": "Ubhaya Padangusthasana",
+      "english_name": "Hand to Toe Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Ubhaya-Padangusthasana.png",
+      "local_image": "images/Ubhaya-Padangusthasana.png",
+      "matched_stem": "Ubhaya-Padangusthasana"
+    },
+    {
+      "sanskrit_name": "Upavista Konasana",
+      "english_name": "Seated angle pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/upavistakonasana.png",
+      "local_image": "images/upavistakonasana.png",
+      "matched_stem": "upavistakonasana"
+    },
+    {
+      "sanskrit_name": "Upavista Konasana using prop",
+      "english_name": "Seated angle pose with prop",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Upavista-Konasana-using-prop.png",
+      "local_image": "images/Upavista-Konasana-using-prop.png",
+      "matched_stem": "Upavista-Konasana-using-prop"
+    },
+    {
+      "sanskrit_name": "Urdhva Dhanurasana I",
+      "english_name": "Upward bow pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/urdhvadhanurasana_I.png",
+      "local_image": "images/urdhvadhanurasana_I.png",
+      "matched_stem": "urdhvadhanurasana_I"
+    },
+    {
+      "sanskrit_name": "Urdhva Kukkutasana",
+      "english_name": "Upwards rooster pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Urdhva-Kukkutasana.png",
+      "local_image": "images/Urdhva-Kukkutasana.png",
+      "matched_stem": "Urdhva-Kukkutasana"
+    },
+    {
+      "sanskrit_name": "Urdhva Mukha Paschimottanasana I",
+      "english_name": "Seated forward bend - balancing variation pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Urdhva-Mukha-Paschimottanasana-I.png",
+      "local_image": "images/Urdhva-Mukha-Paschimottanasana-I.png",
+      "matched_stem": "Urdhva-Mukha-Paschimottanasana-I"
+    },
+    {
+      "sanskrit_name": "Urdhva Mukha Paschimottanasana II",
+      "english_name": "Upwards face east west pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/urdhvamukhapaschimottanasanaII.png",
+      "local_image": "images/urdhvamukhapaschimottanasanaII.png",
+      "matched_stem": "urdhvamukhapaschimottanasanaII"
+    },
+    {
+      "sanskrit_name": "Urdhva Mukha Svanasana",
+      "english_name": "Upward facing dog pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/urdhvamukhasvanasana.png",
+      "local_image": "images/urdhvamukhasvanasana.png",
+      "matched_stem": "urdhvamukhasvanasana"
+    },
+    {
+      "sanskrit_name": "Urdhva Prasarita Padasana",
+      "english_name": "Raised legs extention pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/urdhvaprasaritapadasana.png",
+      "local_image": "images/urdhvaprasaritapadasana.png",
+      "matched_stem": "urdhvaprasaritapadasana"
+    },
+    {
+      "sanskrit_name": "Ustrasana",
+      "english_name": "Camel pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/ustrasana.png",
+      "local_image": "images/ustrasana.png",
+      "matched_stem": "ustrasana"
+    },
+    {
+      "sanskrit_name": "Utkatasana",
+      "english_name": "Chair pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/utkatasana.png",
+      "local_image": "images/utkatasana.png",
+      "matched_stem": "utkatasana"
+    },
+    {
+      "sanskrit_name": "Uttana Padasana",
+      "english_name": "Raised Leg Pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/uttanapadasana.png",
+      "local_image": "images/uttanapadasana.png",
+      "matched_stem": "uttanapadasana"
+    },
+    {
+      "sanskrit_name": "Uttanasana",
+      "english_name": "Extreme forward bend",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/uttanasana.png",
+      "local_image": "images/uttanasana.png",
+      "matched_stem": "uttanasana"
+    },
+    {
+      "sanskrit_name": "Utthita Hasta Padangusthasana",
+      "english_name": "Standing hand to toe pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/utthitahastapadangusthasana.png",
+      "local_image": "images/utthitahastapadangusthasana.png",
+      "matched_stem": "utthitahastapadangusthasana"
+    },
+    {
+      "sanskrit_name": "Utthita Parsvakonasana",
+      "english_name": "Side angle stretch pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/utthitaparsvakonasana.png",
+      "local_image": "images/utthitaparsvakonasana.png",
+      "matched_stem": "utthitaparsvakonasana"
+    },
+    {
+      "sanskrit_name": "Utthita Trikonasana",
+      "english_name": "Extended triangle pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/utthitatrikonasana.png",
+      "local_image": "images/utthitatrikonasana.png",
+      "matched_stem": "utthitatrikonasana"
+    },
+    {
+      "sanskrit_name": "Vasisthasana",
+      "english_name": "Side plank pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/vasisthasana.png",
+      "local_image": "images/vasisthasana.png",
+      "matched_stem": "vasisthasana"
+    },
+    {
+      "sanskrit_name": "Viparita Karani",
+      "english_name": "Legs up the wall pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/viparitakarani.png",
+      "local_image": "images/viparitakarani.png",
+      "matched_stem": "viparitakarani"
+    },
+    {
+      "sanskrit_name": "Virabhadrasana I",
+      "english_name": "Proud warrior I pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/virabhadrasanaI.png",
+      "local_image": "images/virabhadrasanaI.png",
+      "matched_stem": "virabhadrasanaI"
+    },
+    {
+      "sanskrit_name": "Virabhadrasana II",
+      "english_name": "Proud warrior II pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/virabhadrasanaII.png",
+      "local_image": "images/virabhadrasanaII.png",
+      "matched_stem": "virabhadrasanaII"
+    },
+    {
+      "sanskrit_name": "Virabhadrasana III",
+      "english_name": "Proud warrior III pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/virabhadrasanaIII.png",
+      "local_image": "images/virabhadrasanaIII.png",
+      "matched_stem": "virabhadrasanaIII"
+    },
+    {
+      "sanskrit_name": "Virasana",
+      "english_name": "Hero pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/virasana.png",
+      "local_image": "images/virasana.png",
+      "matched_stem": "virasana"
+    },
+    {
+      "sanskrit_name": "Vrksasana",
+      "english_name": "Tree pose",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/vrksasana.png",
+      "local_image": "images/vrksasana.png",
+      "matched_stem": "vrksasana"
+    }
+  ],
+  "missing": []
+}

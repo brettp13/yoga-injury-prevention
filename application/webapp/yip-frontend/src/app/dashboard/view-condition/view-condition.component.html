@@ -14,7 +14,11 @@
     </div>
     <div class="row justify-content-center no-gutters" style="margin-top: 50px;">
         <div class="col-md-6 col-sm-12">
-            <img class="img-fluid" src="{{condition.image_one}}">
+            <img *ngIf="condition.image_one | poseImageUrl as imageUrl"
+                 class="img-fluid"
+                 [src]="imageUrl"
+                 (error)="$event.target.remove()"
+                 alt="{{ condition.name }}">
         </div>
         <div class="howYogaCanHelpText col-md-6 col-sm-12">
             <h3>HOW YOGA CAN <span style="color:#40E0D0;">HELP</span></h3>

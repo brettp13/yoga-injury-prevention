@@ -12,3 +12,10 @@
     margin-top: 15px;
     margin-bottom: 15px;
 }
+.blogFeatureImage {
+    display: block;
+    width: min(720px, 90%);
+    max-height: 420px;
+    object-fit: cover;
+    margin: 20px auto 10px;
+}

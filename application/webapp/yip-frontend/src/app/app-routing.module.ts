@@ -11,15 +11,10 @@ import { BlogListComponent } from './blog/blog-list/blog-list.component';
 import { BlogViewComponent } from './blog/blog-view/blog-view.component';
 import { ContactUsPageComponent } from './contact-us-page/contact-us-page.component';
 import { FaqPageComponent } from './faq-page/faq-page.component';
-import { JoinPageComponent } from './join-page/join-page.component';
 import { DashboardComponent } from './dashboard/dashboard.component';
 import { DashboardHomeComponent } from './dashboard/dashboard-home/dashboard-home.component';
 import { SearchByPoseComponent } from './dashboard/search-by-pose/search-by-pose.component';
 import { SearchByConditionComponent } from './dashboard/search-by-condition/search-by-condition.component';
-import { MyAccountComponent } from './dashboard/my-account/my-account.component';
-import { AuthGuard } from './shared/guards/auth-guard.service';
-import { AccountDetailsComponent } from './dashboard/my-account/account-details/account-details.component';
-import { SubscriptionComponent } from './dashboard/my-account/subscription/subscription.component';
 import { ViewPoseComponent } from './dashboard/view-pose/view-pose.component';
 import { SearchbarComponent } from './dashboard/search-by-pose/searchbar/searchbar.component';
 import { SearchComponent } from './dashboard/search-by-condition/search/search.component';
@@ -44,52 +39,42 @@ const appRoutes: Routes = [
     ] },
     { path: 'contact', component: ContactUsPageComponent },
     { path: 'faq', component: FaqPageComponent},
-    { path: 'join-yip', component: JoinPageComponent },
-    { path: 'dashboard', component: DashboardComponent, canActivate: [AuthGuard], children: [
+    { path: 'dashboard', component: DashboardComponent, children: [
       {
-        path: '', component: DashboardHomeComponent, canActivate: [AuthGuard]
+        path: '', component: DashboardHomeComponent
       },
       {
-        path: 'search-by-pose', component: SearchByPoseComponent, canActivate: [AuthGuard], children: [
+        path: 'search-by-pose', component: SearchByPoseComponent, children: [
           {
-            path: '', component: SearchbarComponent, canActivate: [AuthGuard]
+            path: '', component: SearchbarComponent
           }
         ]
       },
       {
-        path: 'pose-view', component: ViewPoseComponent, canActivate: [AuthGuard]
+        path: 'pose-view', component: ViewPoseComponent
       },
       {
-        path: 'medical-glossary', component: MedicalGlossaryComponent, canActivate: [AuthGuard]
+        path: 'medical-glossary', component: MedicalGlossaryComponent
       },
       {
-        path: 'view-video', component: ViewVideoComponent, canActivate: [AuthGuard]
+        path: 'view-video', component: ViewVideoComponent
       },
       {
-        path: 'search-by-condition', component: SearchByConditionComponent, canActivate: [AuthGuard], children: [
+        path: 'search-by-condition', component: SearchByConditionComponent, children: [
           {
-            path: '', component: SearchComponent, canActivate: [AuthGuard]
+            path: '', component: SearchComponent
           },
           {
-            path: 'search-results', component: SearchResultsComponent, canActivate: [AuthGuard]
+            path: 'search-results', component: SearchResultsComponent
           },
           {
-            path: 'filter-poses', component: FilterPosesComponent, canActivate: [AuthGuard]
+            path: 'filter-poses', component: FilterPosesComponent
           }
         ]
       },
       {
-        path: 'view-condition', component: ViewConditionComponent, canActivate: [AuthGuard]
-      },
-      {
-        path: 'my-account', component: MyAccountComponent, canActivate: [AuthGuard], children: [
-          {
-            path: '', component: AccountDetailsComponent, canActivate: [AuthGuard]
-          },
-          {
-            path: 'subscription', component: SubscriptionComponent, canActivate: [AuthGuard]
-          }
-      ]}
+        path: 'view-condition', component: ViewConditionComponent
+      }
     ]},
     { path: '**', redirectTo: '/not-found' },
   ]

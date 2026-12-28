@@ -6,7 +6,7 @@
         <div class="col-sm-2">
             <a data-toggle="modal"
                data-target="#helpModal">
-                <i class="bi bi-question-circle-fill help-icon"></i> Help
+                <span class="help-glyph" aria-hidden="true">&#9432;</span> Help
             </a>
         </div>
     </div>
@@ -27,7 +27,7 @@
                     data-toggle="tooltip"
                     data-placement="top"
                     [title]="toolTipText"
-                    (click)="areConditionsSelected === true && viewPoses()"><i class="bi bi-search" style="padding-right:5px;"></i>  View poses</button>
+                    (click)="areConditionsSelected === true && viewPoses()"><span class="btn-glyph" aria-hidden="true">&#128269;</span> View poses</button>
         </div>
     </div>
 
@@ -104,7 +104,7 @@
                   data-placement="top"
                   [title]="toolTipText"
                   data-dismiss="modal"
-                  (click)="areConditionsSelected === true && viewPoses()"><i class="bi bi-search" style="padding-right:5px;"></i>  View poses</button>        
+                  (click)="areConditionsSelected === true && viewPoses()"><span class="btn-glyph" aria-hidden="true">&#128269;</span> View poses</button>        
         </div>
       </div>
     </div>

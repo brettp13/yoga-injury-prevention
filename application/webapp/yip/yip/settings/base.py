@@ -32,11 +32,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
-    'rest_framework.authtoken',
     'storages',
     # Custom apps
-    'userauth',
-    'user_profiles',
     'yogaposes',
     'taggit',
     'conditions',
@@ -46,8 +43,6 @@ INSTALLED_APPS = [
     'acknowledgements',
     'corsheaders',
     'contact_us',
-    'stripe',
-    'campaign_tracker',
 ]
 
 MIDDLEWARE = [
@@ -139,10 +134,13 @@ STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
 STATIC_URL = '/static/'
 
 
+# Paywall removed: all API endpoints are public, so no authentication backend
+# is configured. DRF's default permission (AllowAny) applies.
 REST_FRAMEWORK = {
-    'DEFAULT_AUTHENTICATION_CLASSES': (
-        'rest_framework.authentication.TokenAuthentication',
-    )
+    'DEFAULT_AUTHENTICATION_CLASSES': (),
+    'DEFAULT_PERMISSION_CLASSES': (
+        'rest_framework.permissions.AllowAny',
+    ),
 }
 
 EMAIL_HOST = os.environ['EMAIL_HOST']

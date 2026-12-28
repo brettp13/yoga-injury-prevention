@@ -1,0 +1,470 @@
+{
+  "source": "https://yogatherapedia.org/wp-json/wp/v2/media",
+  "found_count": 77,
+  "missing_count": 0,
+  "conditions": [
+    {
+      "condition_name": "Abdominal Hernia",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Hernia-abdominal.png",
+      "local_image": "images/Hernia-abdominal.png",
+      "matched_stem": "Hernia-abdominal"
+    },
+    {
+      "condition_name": "After Breast Cancer Surgery",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Breast-Cancer.png",
+      "local_image": "images/Breast-Cancer.png",
+      "matched_stem": "Breast-Cancer"
+    },
+    {
+      "condition_name": "Anterior Cruciate Ligament Tear",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Anterior-Cruciate-Ligament-Tear.png",
+      "local_image": "images/Anterior-Cruciate-Ligament-Tear.png",
+      "matched_stem": "Anterior-Cruciate-Ligament-Tear"
+    },
+    {
+      "condition_name": "Anterior Total Hip Replacement",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Anterior-Total-Hip-Replacement.png",
+      "local_image": "images/Anterior-Total-Hip-Replacement.png",
+      "matched_stem": "Anterior-Total-Hip-Replacement"
+    },
+    {
+      "condition_name": "Anterolisthesis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Anterolisthesis.png",
+      "local_image": "images/Anterolisthesis.png",
+      "matched_stem": "Anterolisthesis"
+    },
+    {
+      "condition_name": "Arterial Peripheral Vascular Disease",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Arterial-Peripheral-Vascular-Disease.png",
+      "local_image": "images/Arterial-Peripheral-Vascular-Disease.png",
+      "matched_stem": "Arterial-Peripheral-Vascular-Disease"
+    },
+    {
+      "condition_name": "Arthritis (facet), Facet Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/FACET_SYNDROME.png",
+      "local_image": "images/FACET_SYNDROME.png",
+      "matched_stem": "FACET_SYNDROME"
+    },
+    {
+      "condition_name": "Arthritis Hip",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Arthritis-Hip.png",
+      "local_image": "images/Arthritis-Hip.png",
+      "matched_stem": "Arthritis-Hip"
+    },
+    {
+      "condition_name": "Arthritis Knee",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Arthritis-Knee.png",
+      "local_image": "images/Arthritis-Knee.png",
+      "matched_stem": "Arthritis-Knee"
+    },
+    {
+      "condition_name": "Arthritis Shoulder",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Arthritis-Shoulder.png",
+      "local_image": "images/Arthritis-Shoulder.png",
+      "matched_stem": "Arthritis-Shoulder"
+    },
+    {
+      "condition_name": "Asthma",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Asthma-one-form-of-COPD.png",
+      "local_image": "images/Asthma-one-form-of-COPD.png",
+      "matched_stem": "Asthma-one-form-of-COPD"
+    },
+    {
+      "condition_name": "Asthma, one form of COPD",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Asthma-one-form-of-COPD.png",
+      "local_image": "images/Asthma-one-form-of-COPD.png",
+      "matched_stem": "Asthma-one-form-of-COPD"
+    },
+    {
+      "condition_name": "Carpal Tunnel Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Carpal-Tunnel-Syndrome.png",
+      "local_image": "images/Carpal-Tunnel-Syndrome.png",
+      "matched_stem": "Carpal-Tunnel-Syndrome"
+    },
+    {
+      "condition_name": "Cervical Herniated Disc",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Herniated-Cervical-Disc.png",
+      "local_image": "images/Herniated-Cervical-Disc.png",
+      "matched_stem": "Herniated-Cervical-Disc"
+    },
+    {
+      "condition_name": "Cervical Spinal Stenosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Cervical-Spinal-Stenosis.png",
+      "local_image": "images/Cervical-Spinal-Stenosis.png",
+      "matched_stem": "Cervical-Spinal-Stenosis"
+    },
+    {
+      "condition_name": "Chondromalacia Patellae",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Chondromalacia-Patellae.png",
+      "local_image": "images/Chondromalacia-Patellae.png",
+      "matched_stem": "Chondromalacia-Patellae"
+    },
+    {
+      "condition_name": "Congestive Heart Failure",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Congestive-Heart-Failure.png",
+      "local_image": "images/Congestive-Heart-Failure.png",
+      "matched_stem": "Congestive-Heart-Failure"
+    },
+    {
+      "condition_name": "Coronary Arterial Disease",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/coronary_arterial_disease.png",
+      "local_image": "images/coronary_arterial_disease.png",
+      "matched_stem": "coronary_arterial_disease"
+    },
+    {
+      "condition_name": "Coronary Artery Disease",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Coronary-Arterial-Disease.png",
+      "local_image": "images/Coronary-Arterial-Disease.png",
+      "matched_stem": "Coronary-Arterial-Disease"
+    },
+    {
+      "condition_name": "Diabetes Mellitis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Diabetes-Mellitis.png",
+      "local_image": "images/Diabetes-Mellitis.png",
+      "matched_stem": "Diabetes-Mellitis"
+    },
+    {
+      "condition_name": "Dupuytrens Contracture",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Dupuytrens-Contracture.png",
+      "local_image": "images/Dupuytrens-Contracture.png",
+      "matched_stem": "Dupuytrens-Contracture"
+    },
+    {
+      "condition_name": "Emotional Instability",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Emotional-Instability.png",
+      "local_image": "images/Emotional-Instability.png",
+      "matched_stem": "Emotional-Instability"
+    },
+    {
+      "condition_name": "Facet Arthritis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Facet-Syndrome.png",
+      "local_image": "images/Facet-Syndrome.png",
+      "matched_stem": "Facet-Syndrome"
+    },
+    {
+      "condition_name": "Facet Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/FACET_SYNDROME.png",
+      "local_image": "images/FACET_SYNDROME.png",
+      "matched_stem": "FACET_SYNDROME"
+    },
+    {
+      "condition_name": "GERD",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/gerd.png",
+      "local_image": "images/gerd.png",
+      "matched_stem": "gerd"
+    },
+    {
+      "condition_name": "GERD - Gastroesophageal Reflux Disease.",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/GERD-Gastroesophageal-Reflux-Disease.png",
+      "local_image": "images/GERD-Gastroesophageal-Reflux-Disease.png",
+      "matched_stem": "GERD-Gastroesophageal-Reflux-Disease"
+    },
+    {
+      "condition_name": "Glaucoma",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Glaucoma.png",
+      "local_image": "images/Glaucoma.png",
+      "matched_stem": "Glaucoma"
+    },
+    {
+      "condition_name": "Hernia (abdominal)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Hernia-abdominal.png",
+      "local_image": "images/Hernia-abdominal.png",
+      "matched_stem": "Hernia-abdominal"
+    },
+    {
+      "condition_name": "Herniated Cervical Disc",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Herniated-Cervical-Disc.png",
+      "local_image": "images/Herniated-Cervical-Disc.png",
+      "matched_stem": "Herniated-Cervical-Disc"
+    },
+    {
+      "condition_name": "Herniated Lumbar Disc",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/herniated_lumbar_disc.png",
+      "local_image": "images/herniated_lumbar_disc.png",
+      "matched_stem": "herniated_lumbar_disc"
+    },
+    {
+      "condition_name": "Herniated Lumbar Intervertebral Disc(s)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/herniated_lumbar_disc.png",
+      "local_image": "images/herniated_lumbar_disc.png",
+      "matched_stem": "herniated_lumbar_disc"
+    },
+    {
+      "condition_name": "Herniated Lumbar Nucleus Pulposus",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Herniated-Lumbar-Disc.png",
+      "local_image": "images/Herniated-Lumbar-Disc.png",
+      "matched_stem": "Herniated-Lumbar-Disc"
+    },
+    {
+      "condition_name": "Herniated Thoracic Disc",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/herniated_thoracic_disc.png",
+      "local_image": "images/herniated_thoracic_disc.png",
+      "matched_stem": "herniated_thoracic_disc"
+    },
+    {
+      "condition_name": "Hypertension",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/hypertension.png",
+      "local_image": "images/hypertension.png",
+      "matched_stem": "hypertension"
+    },
+    {
+      "condition_name": "Imbalance",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Imbalance.png",
+      "local_image": "images/Imbalance.png",
+      "matched_stem": "Imbalance"
+    },
+    {
+      "condition_name": "Insomnia",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Insomnia.png",
+      "local_image": "images/Insomnia.png",
+      "matched_stem": "Insomnia"
+    },
+    {
+      "condition_name": "Ischial Bursitis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/ischial_bursitis.png",
+      "local_image": "images/ischial_bursitis.png",
+      "matched_stem": "ischial_bursitis"
+    },
+    {
+      "condition_name": "Knee Arthritis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/arthritis_knee.png",
+      "local_image": "images/arthritis_knee.png",
+      "matched_stem": "arthritis_knee"
+    },
+    {
+      "condition_name": "Kyphosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/kyphosis.png",
+      "local_image": "images/kyphosis.png",
+      "matched_stem": "kyphosis"
+    },
+    {
+      "condition_name": "Lasik Surgery",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Lasik-Surgery.png",
+      "local_image": "images/Lasik-Surgery.png",
+      "matched_stem": "Lasik-Surgery"
+    },
+    {
+      "condition_name": "Lateral Meniscal Tear",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/LATERAL_MENISCAL_TEAR.png",
+      "local_image": "images/LATERAL_MENISCAL_TEAR.png",
+      "matched_stem": "LATERAL_MENISCAL_TEAR"
+    },
+    {
+      "condition_name": "Lumbar Spinal Stenosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Lumbar-Spinal-Stenosis.png",
+      "local_image": "images/Lumbar-Spinal-Stenosis.png",
+      "matched_stem": "Lumbar-Spinal-Stenosis"
+    },
+    {
+      "condition_name": "Medial Meniscal Tear",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Medial-Meniscal-Tear.png",
+      "local_image": "images/Medial-Meniscal-Tear.png",
+      "matched_stem": "Medial-Meniscal-Tear"
+    },
+    {
+      "condition_name": "Menstruation",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/menstruation.png",
+      "local_image": "images/menstruation.png",
+      "matched_stem": "menstruation"
+    },
+    {
+      "condition_name": "Multiple Sclerosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Multiple-Sclerosis.png",
+      "local_image": "images/Multiple-Sclerosis.png",
+      "matched_stem": "Multiple-Sclerosis"
+    },
+    {
+      "condition_name": "Nosebleed",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Nosebleed.png",
+      "local_image": "images/Nosebleed.png",
+      "matched_stem": "Nosebleed"
+    },
+    {
+      "condition_name": "Orthostatic Hypotension",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Orthostatic-Hypotension.png",
+      "local_image": "images/Orthostatic-Hypotension.png",
+      "matched_stem": "Orthostatic-Hypotension"
+    },
+    {
+      "condition_name": "Osteoporosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Osteoporosis.png",
+      "local_image": "images/Osteoporosis.png",
+      "matched_stem": "Osteoporosis"
+    },
+    {
+      "condition_name": "Piriformis Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Piriformis-Syndrome.png",
+      "local_image": "images/Piriformis-Syndrome.png",
+      "matched_stem": "Piriformis-Syndrome"
+    },
+    {
+      "condition_name": "Plantar Fasciitis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Plantar-Fasciitis.png",
+      "local_image": "images/Plantar-Fasciitis.png",
+      "matched_stem": "Plantar-Fasciitis"
+    },
+    {
+      "condition_name": "Posterior Cruciate Ligament Tear",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Posterior-Cruciate-Ligament-Tear.png",
+      "local_image": "images/Posterior-Cruciate-Ligament-Tear.png",
+      "matched_stem": "Posterior-Cruciate-Ligament-Tear"
+    },
+    {
+      "condition_name": "Posterior Total Hip Replacement",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Posterior-Total-Hip-Replacement.png",
+      "local_image": "images/Posterior-Total-Hip-Replacement.png",
+      "matched_stem": "Posterior-Total-Hip-Replacement"
+    },
+    {
+      "condition_name": "Pregnancy",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/pregnancy.png",
+      "local_image": "images/pregnancy.png",
+      "matched_stem": "pregnancy"
+    },
+    {
+      "condition_name": "Pregnancy (second and third trimesters)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Pregnancy-second-and-third-trimesters.png",
+      "local_image": "images/Pregnancy-second-and-third-trimesters.png",
+      "matched_stem": "Pregnancy-second-and-third-trimesters"
+    },
+    {
+      "condition_name": "Quadratus Lumborum Soasm",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Quadratus-Lumborum-Spasm.png",
+      "local_image": "images/Quadratus-Lumborum-Spasm.png",
+      "matched_stem": "Quadratus-Lumborum-Spasm"
+    },
+    {
+      "condition_name": "Restless Leg Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Restless-Legs-Syndrome.png",
+      "local_image": "images/Restless-Legs-Syndrome.png",
+      "matched_stem": "Restless-Legs-Syndrome"
+    },
+    {
+      "condition_name": "Retinal Tear",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Retinal-Tear.png",
+      "local_image": "images/Retinal-Tear.png",
+      "matched_stem": "Retinal-Tear"
+    },
+    {
+      "condition_name": "Retrolisthesis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/RETROLISTHESIS.png",
+      "local_image": "images/RETROLISTHESIS.png",
+      "matched_stem": "RETROLISTHESIS"
+    },
+    {
+      "condition_name": "Rotator Cuff Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Rotator-Cuff-Syndrome.png",
+      "local_image": "images/Rotator-Cuff-Syndrome.png",
+      "matched_stem": "Rotator-Cuff-Syndrome"
+    },
+    {
+      "condition_name": "Sacroiliac Joint Derangement",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/07/Sacriiliac_joint_derangement.png",
+      "local_image": "images/Sacriiliac_joint_derangement.png",
+      "matched_stem": "Sacriiliac_joint_derangement"
+    },
+    {
+      "condition_name": "Sciatica",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/sciatica.png",
+      "local_image": "images/sciatica.png",
+      "matched_stem": "sciatica"
+    },
+    {
+      "condition_name": "Scoliosis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/scoliosis.png",
+      "local_image": "images/scoliosis.png",
+      "matched_stem": "scoliosis"
+    },
+    {
+      "condition_name": "SI Derangement, Sacroiliac Joint Derangement",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/SI-Derangement-Sacroiliac-Joint-Derangement.png",
+      "local_image": "images/SI-Derangement-Sacroiliac-Joint-Derangement.png",
+      "matched_stem": "SI-Derangement-Sacroiliac-Joint-Derangement"
+    },
+    {
+      "condition_name": "Spinal Fracture (anterior vertebral body, wedge fracture)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/spinal_fracture.png",
+      "local_image": "images/spinal_fracture.png",
+      "matched_stem": "spinal_fracture"
+    },
+    {
+      "condition_name": "Spinal Fracture (vertebral body), Compression Fracture",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Spinal-Fracture-vertebral-body-Compression-Fracture.png",
+      "local_image": "images/Spinal-Fracture-vertebral-body-Compression-Fracture.png",
+      "matched_stem": "Spinal-Fracture-vertebral-body-Compression-Fracture"
+    },
+    {
+      "condition_name": "Spondylolisthesis (anterolisthesis)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/spondylolisthesis.png",
+      "local_image": "images/spondylolisthesis.png",
+      "matched_stem": "spondylolisthesis"
+    },
+    {
+      "condition_name": "Spondylolisthesis(retrolisthesis)",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/spondylolisthesis.png",
+      "local_image": "images/spondylolisthesis.png",
+      "matched_stem": "spondylolisthesis"
+    },
+    {
+      "condition_name": "Sprained Ankle",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Sprained-Ankle.png",
+      "local_image": "images/Sprained-Ankle.png",
+      "matched_stem": "Sprained-Ankle"
+    },
+    {
+      "condition_name": "Tennis Elbow",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Tennis-Elbow.png",
+      "local_image": "images/Tennis-Elbow.png",
+      "matched_stem": "Tennis-Elbow"
+    },
+    {
+      "condition_name": "Thoracic outlet Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Thoracic-Outlet-Syndrome.png",
+      "local_image": "images/Thoracic-Outlet-Syndrome.png",
+      "matched_stem": "Thoracic-Outlet-Syndrome"
+    },
+    {
+      "condition_name": "Thoracic Outlet Syndrome",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/thoracic_outlet_syndrome.png",
+      "local_image": "images/thoracic_outlet_syndrome.png",
+      "matched_stem": "thoracic_outlet_syndrome"
+    },
+    {
+      "condition_name": "Torn Abductors",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Torn-Abductors.png",
+      "local_image": "images/Torn-Abductors.png",
+      "matched_stem": "Torn-Abductors"
+    },
+    {
+      "condition_name": "Torn Adductor",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Torn-Adductor.png",
+      "local_image": "images/Torn-Adductor.png",
+      "matched_stem": "Torn-Adductor"
+    },
+    {
+      "condition_name": "Torn Hamstring",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Torn-Hamstring.png",
+      "local_image": "images/Torn-Hamstring.png",
+      "matched_stem": "Torn-Hamstring"
+    },
+    {
+      "condition_name": "Total Knee Replacement",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Total-Knee-Replacement.png",
+      "local_image": "images/Total-Knee-Replacement.png",
+      "matched_stem": "Total-Knee-Replacement"
+    },
+    {
+      "condition_name": "Trochanteric Bursitis",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Trochanteric-Bursitis.png",
+      "local_image": "images/Trochanteric-Bursitis.png",
+      "matched_stem": "Trochanteric-Bursitis"
+    },
+    {
+      "condition_name": "Venous Peripheral Vascular Disease",
+      "source_url": "https://yogatherapedia.org/wp-content/uploads/2025/02/Venous-Peripheral-Vascular-Disease.png",
+      "local_image": "images/Venous-Peripheral-Vascular-Disease.png",
+      "matched_stem": "Venous-Peripheral-Vascular-Disease"
+    }
+  ],
+  "missing": []
+}
